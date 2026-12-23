@@ -4,8 +4,8 @@
 //
 // The build fills in the version and the list of files.
 
-const CACHE = "open-note-viewer-1a852d0c92bb";
-const FILES = ["./assets/PageEditor-ChAE5y4-.js","./assets/index-Bo50zIeb.js","./assets/index-CM1fHpht.css","./assets/opennote_merge_web-pxQnUVbi.wasm","./icon-180.png","./icon-192.png","./icon-512.png","./","./manifest.webmanifest"];
+const CACHE = "open-note-viewer-cd44a93e97bc";
+const FILES = ["./assets/PageEditor-UMARuwXl.js","./assets/index-CM1fHpht.css","./assets/index-DgTnVLbA.js","./assets/opennote_merge_web-pxQnUVbi.wasm","./icon-180.png","./icon-192.png","./icon-512.png","./","./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
